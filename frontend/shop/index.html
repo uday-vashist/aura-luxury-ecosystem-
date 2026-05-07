@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Boutique | Aura</title>
+    <link rel="stylesheet" href="/assets/css/styles.css">
+    <style>
+        .shop-header {
+            text-align: center;
+            margin-bottom: 4rem;
+        }
+        .shop-header h1 {
+            font-size: 3rem;
+            color: var(--accent-color);
+            margin-bottom: 1rem;
+        }
+        
+        /* Grid Layout for Products */
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 3rem;
+        }
+        
+        .product-card {
+            background-color: rgba(245, 245, 245, 0.02);
+            border: 1px solid rgba(245, 245, 245, 0.05);
+            transition: transform var(--transition-speed), border-color var(--transition-speed);
+        }
+        
+        .product-card:hover {
+            transform: translateY(-5px);
+            border-color: rgba(212, 175, 55, 0.3);
+        }
+        
+        .product-image {
+            width: 100%;
+            height: 400px;
+            background-size: cover;
+            background-position: center;
+        }
+        
+        .product-info {
+            padding: 1.5rem;
+            text-align: center;
+        }
+        
+        .product-info h3 {
+            font-size: 1.2rem;
+            margin-bottom: 0.5rem;
+            letter-spacing: 1px;
+        }
+        
+        .product-info .price {
+            color: var(--accent-color);
+            margin-bottom: 1.5rem;
+            font-weight: 500;
+        }
+        
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">Aura</div>
+        <nav>
+            <ul>
+                <li><a href="/">Home</a></li>
+                <li><a href="/about/">About</a></li>
+                <li><a href="/shop/">Boutique</a></li>
+                <li><a href="/contact/">Contact</a></li>
+                <li class="cart-icon">Cart <span class="cart-count" style="display:none;">0</span></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <div class="shop-header">
+            <h1>The Collection</h1>
+            <p>Curated excellence. Discover our exclusive pieces.</p>
+        </div>
+
+        <div class="product-grid" id="product-grid">
+            <!-- Products will be injected via JS -->
+        </div>
+    </main>
+
+    <footer>
+        &copy; 2026 Aura Luxury Fashion. All rights reserved.
+    </footer>
+
+    <script src="/assets/js/main.js"></script>
+    <script src="/assets/js/shop.js"></script>
+    <script src="/assets/js/chat.js"></script>
+</body>
+</html>
